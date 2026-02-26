@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Deploy the website and provide a live URL",
+  "projectName": "The Circle Creations",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "text": "Deploy the current The Circle Creations website to the Internet Computer mainnet and make it publicly accessible via a live URL (*.icp0.io canister URL).",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "deploy the website now and give me an url"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The website is successfully deployed to the Internet Computer.",
+        "A publicly accessible live URL (e.g., https://<canister-id>.icp0.io) is provided.",
+        "All pages and sections (Hero, Services, About Us, Contact, Footer) are visible and functional at the live URL.",
+        "All links (mailto, WhatsApp, nav) work correctly on the deployed site."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change any existing site content, branding, or functionality during deployment.",
+    "Do not modify any immutable frontend paths."
+  ],
+  "nonGoals": [
+    "Custom domain configuration (thecirclecreations.in) — this requires manual DNS steps outside the platform.",
+    "Any new feature additions or UI changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

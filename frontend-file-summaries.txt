@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Simplified TanStack Router to a single home route, removing all e-commerce routes (shop, checkout, order confirmation).",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that provides consistent structure with Header, main content area with Outlet, and Footer across all pages.",
+  "frontend/src/components/Header.tsx": "Sticky header with logo, anchor-scroll nav links, a WhatsApp button linking to wa.me/919148872139 (opens in new tab), and a \"Get In Touch\" CTA — fully responsive for desktop and mobile.",
+  "frontend/src/components/Footer.tsx": "Footer with The Circle Creations logo, quick nav links, and contact details where the email (hello@thecirclecreations.com) is a clickable mailto: link and WhatsApp (+91 9148872139) opens wa.me/919148872139 in a new tab. Includes copyright and caffeine.ai attribution.",
+  "frontend/src/components/AboutUs.tsx": "Replaced pet content with The Circle Creations agency bio, brand highlights checklist, and a founder card featuring Priyanka Swapnar as Founder & Creative Director with profile image and quote.",
+  "frontend/src/components/Services.tsx": "Replaced pet services with four digital marketing service cards (Content Marketing, Website Designing, Social Media Handling, Email Marketing) in a responsive 1/2/4-column grid with icons, images, and hover effects.",
+  "frontend/src/components/Hero.tsx": "New hero section for The Circle Creations with dark brand-black background, hero image overlay, script accent, headline, subheadline, two CTA buttons (Services/Contact), and animated stats row.",
+  "frontend/src/components/ProductCard.tsx": "Product card component displaying individual product details with name, description, price, stock status, and add-to-cart functionality.",
+  "frontend/src/components/Cart.tsx": "Shopping cart component shown in a sheet/drawer, displaying cart items with quantity controls, remove buttons, total price, and checkout button.",
+  "frontend/src/pages/Home.tsx": "Updated Home page to compose Hero → Services → AboutUs → Contact sections for the digital marketing agency landing page.",
+  "frontend/src/pages/Shop.tsx": "Shop page displaying all available products in a grid layout with loading states and error handling.",
+  "frontend/src/pages/Checkout.tsx": "Checkout page showing order summary with all cart items, total price, and place order functionality with error handling.",
+  "frontend/src/pages/OrderConfirmation.tsx": "Order confirmation page displaying success message with order IDs and navigation options after successful purchase.",
+  "frontend/src/hooks/useCart.ts": "Zustand store hook managing shopping cart state with add, remove, update quantity, clear, and calculate total price functions, persisted to localStorage.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file kept for future backend integration; no active queries needed for this static marketing website.",
+  "frontend/src/index.css": "Replaced warm earthy OKLCH palette with The Circle Creations brand palette — white backgrounds, near-black foreground, champagne gold primary/secondary, and soft mint green accent. Added brand-specific CSS custom properties.",
+  "frontend/tailwind.config.js": "Updated Tailwind theme with Montserrat (sans), Cormorant Garamond (display), and Dancing Script (script) fonts; added brand color tokens (gold, mint, black, white) and gold/mint box-shadow utilities.",
+  "frontend/public/DOMAIN_SETUP.md": "Documentation providing step-by-step instructions for configuring the panasouthpaws.com domain with DNS records and Internet Computer canister setup.",
+  "frontend/index.html": "Updated page title to \"The Circle Creations - Digital Marketing Agency\" with updated meta description and Google Fonts imports for Cormorant Garamond, Montserrat, and Dancing Script.",
+  "frontend/src/components/Contact.tsx": "Contact section with three cards — email (hello@thecirclecreations.com as a clickable mailto: link), WhatsApp (+91 9148872139 opening wa.me/919148872139 in a new tab), and Bangalore address. Includes a CTA strip with a direct mailto link at the bottom."
+}

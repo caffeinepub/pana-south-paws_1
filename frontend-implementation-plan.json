@@ -1,0 +1,69 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Deploy The Circle Creations website to Internet Computer mainnet",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "summary": "Deploy the current The Circle Creations website to the Internet Computer mainnet and provide a publicly accessible live URL",
+      "acceptanceCriteria": [
+        "The website is successfully deployed to the Internet Computer.",
+        "A publicly accessible live URL (e.g., https://<canister-id>.icp0.io) is provided.",
+        "All pages and sections (Hero, Services, About Us, Contact, Footer) are visible and functional at the live URL.",
+        "All links (mailto, WhatsApp, nav) work correctly on the deployed site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Verify that routing configuration is production-ready with proper base path handling for Internet Computer deployment. Ensure the router correctly serves the home route and Layout wrapper without any localhost-specific configurations."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Verify the application entry point is correctly configured for production deployment with proper provider wrapping (QueryClientProvider, InternetIdentityProvider) and no development-only code paths that would break in production."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Ensure the HTML entry point uses relative paths for all assets (favicon, scripts) and that meta tags are production-ready. Verify Google Fonts imports work correctly when deployed to an .icp0.io domain."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Verify the Home page correctly renders all sections (Hero, Services, AboutUs, Contact) with proper asset references that will resolve correctly when deployed to the Internet Computer mainnet."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Verify the Hero section background image and all asset references use paths that will resolve correctly in production. Ensure CTA buttons that scroll to sections work with the deployed router configuration."
+        },
+        {
+          "path": "frontend/src/components/Services.tsx",
+          "operation": "modify",
+          "description": "Verify all service card images reference the correct workspace paths (frontend/public/assets/generated/service-*.dim_200x200.png) and will load correctly from the deployed canister. Ensure the grid layout renders properly across all viewport sizes."
+        },
+        {
+          "path": "frontend/src/components/AboutUs.tsx",
+          "operation": "modify",
+          "description": "Verify the founder avatar image references the correct workspace path (frontend/public/assets/generated/founder-avatar.dim_400x400.png) and loads correctly in production. Ensure the brand highlights checklist and bio text display properly."
+        },
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Verify all contact links (mailto:hello@thecirclecreations.com, WhatsApp wa.me/919148872139) work correctly when clicked on the deployed site. Ensure external links open in new tabs as intended."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Verify the sticky navigation header renders correctly with the logo and that all smooth-scroll nav links function properly on the deployed site. Ensure the WhatsApp CTA button and 'Get In Touch' button work as expected in production."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Verify all footer links (quick nav with smooth scroll, mailto email, WhatsApp link) work correctly on the deployed site. Ensure the brand logo, copyright text, and attribution display properly in production."
+        }
+      ]
+    }
+  ]
+}
